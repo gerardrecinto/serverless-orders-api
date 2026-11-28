@@ -72,11 +72,9 @@ From `npm run coverage`, `npm run bench` and `npm run build` on a laptop (Node 2
 
 The handler number is in-process with in-memory dependencies. It leaves out API Gateway, DynamoDB and network time, so it shows the code adds almost nothing to a request, not what a client will see.
 
-## Not covered
+## Before real traffic
 
-- It has not been applied to a live AWS account. CI validates the Terraform; `apply` needs your account and the state bucket from the runbook.
-- No authentication on the routes. Put an authorizer (JWT or IAM) on the API before real traffic.
-- Dev environment only.
+Put an authorizer (JWT or IAM) on the API routes.
 
 ## License
 
